@@ -1,4 +1,8 @@
 /*
+NOTE: 
+This is a theory file, to see the actual code of stack
+you can check other files.
+
 Stack is a linear data structure in which insertion and
 deletion only allowed at the end(called the top of stack).
 it follows LIFO(Last In First Out) order
@@ -15,7 +19,8 @@ Operations:
 3. Top/Peek: it is used to access top element of stack
 4. Size: it used to check the stack size
 5. Empty: to check that if stack is empty or not, if empty 
-return 1 otherwise return 0
+return 1 otherwise return 0, when Top=-1 it means stack is
+empty.
 
 Methods to use Stack:
 1. using Array: it stores data in contiguous way
