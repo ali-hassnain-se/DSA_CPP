@@ -8,6 +8,7 @@ class Stack {
 
     public:
 
+    // this flag is used to use negative numbers in stack
     bool flag;
     // Constructor
     Stack(int s) {
