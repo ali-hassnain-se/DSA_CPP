@@ -128,6 +128,7 @@ LinkedIn: [Ali Hassnain](https://www.linkedin.com/in/ali-hassnain-232789352/)
 | [0128-longest-consecutive-sequence](https://github.com/ali-hassnain-se/DSA_CPP/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/ali-hassnain-se/DSA_CPP/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/ali-hassnain-se/DSA_CPP/tree/master/0347-top-k-frequent-elements) |
+| [0387-first-unique-character-in-a-string](https://github.com/ali-hassnain-se/DSA_CPP/tree/master/0387-first-unique-character-in-a-string) |
 | [0409-longest-palindrome](https://github.com/ali-hassnain-se/DSA_CPP/tree/master/0409-longest-palindrome) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/ali-hassnain-se/DSA_CPP/tree/master/1832-check-if-the-sentence-is-pangram) |
 ## String
@@ -138,6 +139,7 @@ LinkedIn: [Ali Hassnain](https://www.linkedin.com/in/ali-hassnain-232789352/)
 | [0013-roman-to-integer](https://github.com/ali-hassnain-se/DSA_CPP/tree/master/0013-roman-to-integer) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/ali-hassnain-se/DSA_CPP/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0049-group-anagrams](https://github.com/ali-hassnain-se/DSA_CPP/tree/master/0049-group-anagrams) |
+| [0387-first-unique-character-in-a-string](https://github.com/ali-hassnain-se/DSA_CPP/tree/master/0387-first-unique-character-in-a-string) |
 | [0409-longest-palindrome](https://github.com/ali-hassnain-se/DSA_CPP/tree/master/0409-longest-palindrome) |
 | [0415-add-strings](https://github.com/ali-hassnain-se/DSA_CPP/tree/master/0415-add-strings) |
 | [0686-repeated-string-match](https://github.com/ali-hassnain-se/DSA_CPP/tree/master/0686-repeated-string-match) |
@@ -203,6 +205,7 @@ LinkedIn: [Ali Hassnain](https://www.linkedin.com/in/ali-hassnain-232789352/)
 | ------- |
 | [0169-majority-element](https://github.com/ali-hassnain-se/DSA_CPP/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/ali-hassnain-se/DSA_CPP/tree/master/0347-top-k-frequent-elements) |
+| [0387-first-unique-character-in-a-string](https://github.com/ali-hassnain-se/DSA_CPP/tree/master/0387-first-unique-character-in-a-string) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -227,4 +230,8 @@ LinkedIn: [Ali Hassnain](https://www.linkedin.com/in/ali-hassnain-232789352/)
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/ali-hassnain-se/DSA_CPP/tree/master/0128-longest-consecutive-sequence) |
+## Queue
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/ali-hassnain-se/DSA_CPP/tree/master/0387-first-unique-character-in-a-string) |
 <!---LeetCode Topics End-->
