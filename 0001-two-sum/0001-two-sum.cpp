@@ -2,24 +2,23 @@ class Solution {
 public:
     vector<int> twoSum(vector<int>& arr, int target) {
 
+//  Optimized Approach, Using Hash Map, TC=O(N), SC=O(N)
+
+    unordered_map<int, int> mp;
+
+    for(int i=0;i<arr.size();i++) {
+        int complement=target-arr[i];
+
+        if(mp.find(complement) != mp.end())
+        return {mp[complement], i};
+
+        mp[arr[i]]=i;
+    }
+
+    return {};
+
 /*
-    Brute Force Approach, Time Complexity=O(N^2)
-
-        int n=arr.size();
-
-        for(int i=0;i<n-1;i++) {
-            for(int j=i+1;j<n;j++) {
-                if(arr[i]+arr[j]==target)
-                return {i, j};
-            }
-        }
-
-        return {};
-    */
-
-/*
-    Optimized Approach (Using Binary Search),
-    Time Complexity=O(NlogN) 
+Better than Brute Force Approach (Using Binary Search), TC=O(NlogN) 
 
     sort(arr.begin(), arr.end());
 
@@ -37,43 +36,30 @@ public:
             return {i, mid};
 
             else if(arr[mid]<ans)
-            st++;
+            st=mid+1;
 
             else
-            end--;
+            end=mid-1;
         }
     }
 
      return {};
-    */
+*/
 
-//  Most Optimized Approach (Using Two Pointer)
-//  Time Complexity=O(N), Space Complexity=O(N)
+/*
+Brute Force Approach, Time Complexity=O(N^2), SC=O(1)
 
-    // pairs: {value, original index}
-    vector<pair<int, int>> nums;
+        int n=arr.size();
 
-    for(int i=0;i<arr.size();i++) {
-        nums.push_back({arr[i], i});
-    }
+        for(int i=0;i<n-1;i++) {
+            for(int j=i+1;j<n;j++) {
+                if(arr[i]+arr[j]==target)
+                return {i, j};
+            }
+        }
 
-    sort(nums.begin(), nums.end());
+        return {};
+*/
 
-    int st=0, end=nums.size()-1;
-
-    while(st<end) {
-        int sum=nums[st].first+nums[end].first;
-
-        if(sum==target)
-        return {nums[st].second, nums[end].second};
-
-        else if(sum<target)
-        st++;
-
-        else
-        end--;
-    }
-
-    return {};
     }
 };
