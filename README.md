@@ -110,6 +110,7 @@ LinkedIn: [Ali Hassnain](https://www.linkedin.com/in/ali-hassnain-232789352/)
 | [0048-rotate-image](https://github.com/ali-hassnain-se/DSA_CPP/tree/master/0048-rotate-image) |
 | [0069-sqrtx](https://github.com/ali-hassnain-se/DSA-Mastery-CPP/tree/master/0069-sqrtx) |
 | [0415-add-strings](https://github.com/ali-hassnain-se/DSA_CPP/tree/master/0415-add-strings) |
+| [0509-fibonacci-number](https://github.com/ali-hassnain-se/DSA_CPP/tree/master/0509-fibonacci-number) |
 ## Two Pointers
 |  |
 | ------- |
@@ -167,6 +168,7 @@ LinkedIn: [Ali Hassnain](https://www.linkedin.com/in/ali-hassnain-232789352/)
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/ali-hassnain-se/DSA_CPP/tree/master/0042-trapping-rain-water) |
+| [0509-fibonacci-number](https://github.com/ali-hassnain-se/DSA_CPP/tree/master/0509-fibonacci-number) |
 ## Stack
 |  |
 | ------- |
@@ -237,4 +239,12 @@ LinkedIn: [Ali Hassnain](https://www.linkedin.com/in/ali-hassnain-232789352/)
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/ali-hassnain-se/DSA_CPP/tree/master/0387-first-unique-character-in-a-string) |
+## Recursion
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/ali-hassnain-se/DSA_CPP/tree/master/0509-fibonacci-number) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/ali-hassnain-se/DSA_CPP/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
