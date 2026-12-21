@@ -110,6 +110,7 @@ LinkedIn: [Ali Hassnain](https://www.linkedin.com/in/ali-hassnain-232789352/)
 | [0048-rotate-image](https://github.com/ali-hassnain-se/DSA_CPP/tree/master/0048-rotate-image) |
 | [0069-sqrtx](https://github.com/ali-hassnain-se/DSA-Mastery-CPP/tree/master/0069-sqrtx) |
 | [0415-add-strings](https://github.com/ali-hassnain-se/DSA_CPP/tree/master/0415-add-strings) |
+| [0507-perfect-number](https://github.com/ali-hassnain-se/DSA_CPP/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/ali-hassnain-se/DSA_CPP/tree/master/0509-fibonacci-number) |
 ## Two Pointers
 |  |
