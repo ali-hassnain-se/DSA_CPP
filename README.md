@@ -114,6 +114,7 @@ LinkedIn: [Ali Hassnain](https://www.linkedin.com/in/ali-hassnain-232789352/)
 | [0507-perfect-number](https://github.com/ali-hassnain-se/DSA_CPP/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/ali-hassnain-se/DSA_CPP/tree/master/0509-fibonacci-number) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/ali-hassnain-se/DSA_CPP/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [2427-number-of-common-factors](https://github.com/ali-hassnain-se/DSA_CPP/tree/master/2427-number-of-common-factors) |
 ## Two Pointers
 |  |
 | ------- |
@@ -254,12 +255,19 @@ LinkedIn: [Ali Hassnain](https://www.linkedin.com/in/ali-hassnain-232789352/)
 |  |
 | ------- |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/ali-hassnain-se/DSA_CPP/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [2427-number-of-common-factors](https://github.com/ali-hassnain-se/DSA_CPP/tree/master/2427-number-of-common-factors) |
 ## Euclidean Algorithm
 |  |
 | ------- |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/ali-hassnain-se/DSA_CPP/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [2427-number-of-common-factors](https://github.com/ali-hassnain-se/DSA_CPP/tree/master/2427-number-of-common-factors) |
 ## Greatest Common Divisor
 |  |
 | ------- |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/ali-hassnain-se/DSA_CPP/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [2427-number-of-common-factors](https://github.com/ali-hassnain-se/DSA_CPP/tree/master/2427-number-of-common-factors) |
+## Enumeration
+|  |
+| ------- |
+| [2427-number-of-common-factors](https://github.com/ali-hassnain-se/DSA_CPP/tree/master/2427-number-of-common-factors) |
 <!---LeetCode Topics End-->
