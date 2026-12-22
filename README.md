@@ -81,6 +81,7 @@ LinkedIn: [Ali Hassnain](https://www.linkedin.com/in/ali-hassnain-232789352/)
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/ali-hassnain-se/DSA-Mastery-CPP/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ali-hassnain-se/DSA-Mastery-CPP/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/ali-hassnain-se/DSA_CPP/tree/master/0169-majority-element) |
+| [0204-count-primes](https://github.com/ali-hassnain-se/DSA_CPP/tree/master/0204-count-primes) |
 | [0238-product-of-array-except-self](https://github.com/ali-hassnain-se/DSA_CPP/tree/master/0238-product-of-array-except-self) |
 | [0347-top-k-frequent-elements](https://github.com/ali-hassnain-se/DSA_CPP/tree/master/0347-top-k-frequent-elements) |
 | [0674-longest-continuous-increasing-subsequence](https://github.com/ali-hassnain-se/DSA_CPP/tree/master/0674-longest-continuous-increasing-subsequence) |
@@ -110,6 +111,7 @@ LinkedIn: [Ali Hassnain](https://www.linkedin.com/in/ali-hassnain-232789352/)
 | [0013-roman-to-integer](https://github.com/ali-hassnain-se/DSA_CPP/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/ali-hassnain-se/DSA_CPP/tree/master/0048-rotate-image) |
 | [0069-sqrtx](https://github.com/ali-hassnain-se/DSA-Mastery-CPP/tree/master/0069-sqrtx) |
+| [0204-count-primes](https://github.com/ali-hassnain-se/DSA_CPP/tree/master/0204-count-primes) |
 | [0415-add-strings](https://github.com/ali-hassnain-se/DSA_CPP/tree/master/0415-add-strings) |
 | [0507-perfect-number](https://github.com/ali-hassnain-se/DSA_CPP/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/ali-hassnain-se/DSA_CPP/tree/master/0509-fibonacci-number) |
@@ -254,6 +256,7 @@ LinkedIn: [Ali Hassnain](https://www.linkedin.com/in/ali-hassnain-232789352/)
 ## Number Theory
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/ali-hassnain-se/DSA_CPP/tree/master/0204-count-primes) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/ali-hassnain-se/DSA_CPP/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2427-number-of-common-factors](https://github.com/ali-hassnain-se/DSA_CPP/tree/master/2427-number-of-common-factors) |
 ## Euclidean Algorithm
@@ -269,5 +272,18 @@ LinkedIn: [Ali Hassnain](https://www.linkedin.com/in/ali-hassnain-232789352/)
 ## Enumeration
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/ali-hassnain-se/DSA_CPP/tree/master/0204-count-primes) |
 | [2427-number-of-common-factors](https://github.com/ali-hassnain-se/DSA_CPP/tree/master/2427-number-of-common-factors) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/ali-hassnain-se/DSA_CPP/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/ali-hassnain-se/DSA_CPP/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/ali-hassnain-se/DSA_CPP/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
